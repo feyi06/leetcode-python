@@ -26,6 +26,7 @@ Each file starts with the **pattern** used and its **time/space complexity**.
 |---|---------|---------|------|-------|
 | 49 | [Group Anagrams](medium/0049_group_anagrams.py) | Hashing (dict) | O(n·k log k) | O(n·k) |
 | 238 | [Product of Array Except Self](medium/0238_product_of_array_except_self.py) | Prefix/suffix | O(n) | O(n) |
+| 167 | [Two Sum II](medium/0167_two_sum_ii.py) | Two pointers | O(n) | O(1) |
 | 347 | [Top K Frequent Elements](medium/0347_top_k_frequent_elements.py) | Counter + heap | O(n log k) | O(n) |
 
 ## What I'm learning
